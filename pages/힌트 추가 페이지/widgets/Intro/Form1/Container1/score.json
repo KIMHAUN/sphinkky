@@ -1,0 +1,55 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 29,
+  "dynamicBindingPathList": [
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "1rem",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "lbpchirpkb",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 86,
+  "mobileLeftColumn": 2,
+  "mobileRightColumn": 18,
+  "mobileTopRow": 82,
+  "needsErrorInfo": false,
+  "originalBottomRow": 29,
+  "originalTopRow": 16,
+  "overflow": "NONE",
+  "parentColumnSpace": 13.077181458473206,
+  "parentId": "juhex2ul1e",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 61,
+  "shouldTruncate": false,
+  "text": "점수: {{ appsmith.store.password_score_data?.score ?? 0 }} / 100\n길이: {{ appsmith.store.password_score_data?.length ?? 0 }}\n\n대문자: {{appsmith.store.password_score_data?.hasUpper ? \"있음\" : \"없음\"}}\n숫자: {{appsmith.store.password_score_data?.hasNumber ? \"있음\" : \"없음\"}}\n특수문자: {{appsmith.store.password_score_data?.hasSpecial ? \"있음\" : \"없음\"}}\n",
+  "textAlign": "LEFT",
+  "textColor": "#231F20",
+  "topRow": 16,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "1w1tm6w1e1",
+  "widgetName": "score"
+}

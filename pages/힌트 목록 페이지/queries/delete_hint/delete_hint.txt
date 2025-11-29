@@ -1,0 +1,3 @@
+{
+  "hint_index": "{{ Table1.selectedRow.hint_index }}"
+}

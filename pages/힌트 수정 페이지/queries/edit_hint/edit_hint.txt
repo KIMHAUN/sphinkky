@@ -1,0 +1,9 @@
+{
+  "uid": "{{ appsmith.store.user.id }}",
+  "title": "{{ title.text }}",
+  "hint_text": "{{ hint_text.text }}",
+  "category_index": "{{ category_index.selectedOptionValue }}",
+  "tags": "{{ tags.text }}",
+  "updated_at": "{{ new Date().toISOString() }}",
+	"hint_index": "{{ appsmith.store.editingHint.hint_index }}"
+}

@@ -1,0 +1,6 @@
+{
+  "category_index": {{ category_index.selectedOptionValue }},
+  "title": "{{ title.text }}",
+  "hint_text": "{{ hint_text.text }}",
+  "tags": "{{ tags.text }}"
+}

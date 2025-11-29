@@ -1,0 +1,85 @@
+{
+  "appIsExample": false,
+  "appLayout": {
+    "type": "DESKTOP"
+  },
+  "applicationDetail": {
+    "navigationSetting": {
+      "colorStyle": "light",
+      "logoAssetId": "",
+      "logoConfiguration": "logoAndApplicationTitle",
+      "navStyle": "stacked",
+      "orientation": "top",
+      "position": "static",
+      "showNavbar": true,
+      "showSignIn": true
+    },
+    "themeSetting": {
+      "appMaxWidth": "LARGE",
+      "density": 1.0,
+      "sizing": 1.0
+    }
+  },
+  "applicationVersion": 2,
+  "color": "#F5D1D1",
+  "evaluationVersion": 2,
+  "icon": "cat",
+  "pages": [
+    {
+      "id": "검색(메인) 페이지",
+      "isDefault": false
+    },
+    {
+      "id": "힌트 추가 페이지",
+      "isDefault": false
+    },
+    {
+      "id": "힌트 목록 페이지",
+      "isDefault": false
+    },
+    {
+      "id": "통계 페이지",
+      "isDefault": false
+    },
+    {
+      "id": "설정 페이지 (로그인 후)",
+      "isDefault": false
+    },
+    {
+      "id": "회원가입 페이지",
+      "isDefault": false
+    },
+    {
+      "id": "로그인 페이지",
+      "isDefault": true
+    },
+    {
+      "id": "검색(메인) 페이지 (로그인 후)",
+      "isDefault": false
+    },
+    {
+      "id": "힌트 수정 페이지",
+      "isDefault": false
+    }
+  ],
+  "unpublishedAppLayout": {
+    "type": "DESKTOP"
+  },
+  "unpublishedApplicationDetail": {
+    "navigationSetting": {
+      "colorStyle": "light",
+      "logoAssetId": "",
+      "logoConfiguration": "logoAndApplicationTitle",
+      "navStyle": "stacked",
+      "orientation": "top",
+      "position": "static",
+      "showNavbar": true,
+      "showSignIn": true
+    },
+    "themeSetting": {
+      "appMaxWidth": "LARGE",
+      "density": 1.0,
+      "sizing": 1.0
+    }
+  }
+}

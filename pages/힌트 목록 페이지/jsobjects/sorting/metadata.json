@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "692540ee8a3f3113425a185c_1cc425e6-f2ba-4c18-a0a0-38476e30be88",
+  "id": "힌트 목록 페이지_sorting",
+  "unpublishedCollection": {
+    "name": "sorting",
+    "pageId": "힌트 목록 페이지",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "sortOrder",
+        "value": "\"desc\""
+      }
+    ]
+  }
+}

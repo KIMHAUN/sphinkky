@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "692540ee8a3f3113425a185c_02292ce5-7667-4f01-8a53-c2dcdf7e8200",
+  "id": "힌트 수정 페이지_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "힌트 수정 페이지",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "categoryMap",
+        "value": "{\n  \"아이디\": 1,\n  \"비밀번호\": 2,\n  \"연동 로그인\": 3,\n  \"사이트\": 4,\n  \"기념일\": 5,\n  \"기타\": 6\n}"
+      }
+    ]
+  }
+}
